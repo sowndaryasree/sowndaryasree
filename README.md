@@ -5,8 +5,7 @@
 
 <br/><br/>
 
-<a href="https://sowndaryasree.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sowndaryasree.vercel.app-22060f?style=flat&logo=vercel&logoColor=fda4af&labelColor=16040a" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/sowndaryasree"><img src="https://img.shields.io/badge/LinkedIn-Connect-22060f?style=flat&logo=linkedin&logoColor=fda4af&labelColor=16040a" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/sowndaryasree/"><img src="https://img.shields.io/badge/LeetCode-sowndaryasree-22060f?style=flat&logo=leetcode&logoColor=fda4af&labelColor=16040a" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="mailto:sowndaryasree2007@gmail.com"><img src="https://img.shields.io/badge/Email-sowndaryasree2007@gmail.com-22060f?style=flat&logo=gmail&logoColor=fda4af&labelColor=16040a" alt="Email" /></a>
-
+<a href="https://sowndaryasree.vercel.app"><img src="./btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/sowndaryasree"><img src="./btn-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/sowndaryasree/"><img src="./btn-leetcode.svg" height="44" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:sowndaryasree2007@gmail.com"><img src="./btn-email.svg" height="44" alt="Email Me" /></a>
 </div>
 
 ---
