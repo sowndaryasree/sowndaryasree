@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44">
+  <rect x="1" y="1" width="162" height="42" rx="21" fill="#22060f" stroke="#fda4af" stroke-opacity="0.4" stroke-width="1.3" />
+  <g transform="translate(22, 13)" fill="none" stroke="#fda4af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="9" r="8" />
+    <path d="M1 9h16M9 1a12.5 12.5 0 0 1 0 16M9 1a12.5 12.5 0 0 0 0 16" />
+  </g>
+  <text x="95" y="26.5" text-anchor="middle" fill="#faf5f0" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6">PORTFOLIO</text>
+</svg>
